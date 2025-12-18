@@ -1,0 +1,33 @@
+/* Remove the margins and centering that were squashing the app */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left; /* Changes from center to left for professional layout */
+}
+
+/* Ensure the body itself doesn't have default white space */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* Matches your dashboard background */
+  overflow-x: hidden;
+}
+
+/* Optional: Make the scrollbar look better on the dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
